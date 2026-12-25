@@ -9,3 +9,18 @@ employees = [
 
 sorted_employyes=sorted(employees,key=lambda x: (x['department'],-x['salary'],x['name']))
 print(sorted_employyes)
+
+
+import unittest
+
+
+class TestSortDictionary(unittest.TestCase):
+    def test_department_asc_salary_desc_name_asc(self):
+        self.assertEqual(
+            [e["name"] for e in sorted_employyes],
+            ["David", "Emma", "Alice", "Bob", "Charlie", "John"],
+        )
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

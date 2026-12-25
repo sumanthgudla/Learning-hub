@@ -1,0 +1,14 @@
+s='Sumanth'
+original_words=list(s)
+reverse_word=s[::-1]
+print(reverse_word)
+low=0
+high=len(original_words)-1
+while(low<high):
+    temp=original_words[low]
+    original_words[low]=original_words[high]
+    original_words[high]=temp
+    low+=1
+    high-=1
+s=''.join(original_words)
+print(s)

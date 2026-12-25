@@ -12,3 +12,15 @@ for dictionary in employees:
         unique_dictionaries.append(dictionary)
     unique_keys.add(dictionary['id'])
 print(unique_dictionaries)
+
+
+import unittest
+
+
+class TestRemoveDuplicateDictionaries(unittest.TestCase):
+    def test_unique_by_id_keeps_first_occurrence_in_order(self):
+        self.assertEqual([e["id"] for e in unique_dictionaries], [101, 102, 103])
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

@@ -1,5 +1,6 @@
 #1. Create a dictionary of numbers and their squares    
 Input=[1, 2, 3, 4, 5]
+squars={num:num*num for num in Input}
 squares={num:num*num for num in Input}
 print(squares)
 

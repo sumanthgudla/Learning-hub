@@ -24,3 +24,13 @@ Manager based questions
 regulatory
 project 
 about rosche
+
+
+Things to learn
+RAG(in depth)
+Agents
+Security in depth
+evaluation (in depth)
+LMOps or devops or AWS
+scenario based qa
+
